@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://berdnikovae65-coder.github.io/maloy-studio/sitemap.xml
