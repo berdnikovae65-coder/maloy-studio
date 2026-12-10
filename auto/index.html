@@ -1,1 +1,233 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TURBO GARAGE — Автосервис</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#101113;color:#f5f5f5;font-family:Arial,sans-serif}
+header{height:76px;padding:0 8%;display:flex;align-items:center;
+justify-content:space-between;background:#101113;position:sticky;top:0;z-index:10;
+border-bottom:1px solid #292a2d}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+.logo span{color:#e33c37}
+nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#ef4943}
+.hero{min-height:590px;display:flex;align-items:center;padding:70px 10%;
+background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.25)),
+url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.eyebrow{color:#f04b45;letter-spacing:4px;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(43px,7vw,76px);line-height:1.04;margin-bottom:22px}
+h1 span{color:#ef4943}
+.hero p{color:#ccc;line-height:1.8;max-width:490px;margin-bottom:32px}
+.btn{display:inline-block;background:#e33c37;color:white;padding:16px 25px;
+text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#bd2e2a}
+section{padding:85px 9%}
+.section-title{text-align:center;font-size:36px;margin-bottom:14px}
+.section-sub{text-align:center;color:#999;margin-bottom:48px}
+.red{color:#ef4943}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{background:#1b1c20;padding:30px;border:1px solid #303136}
+.service .symbol{font-size:30px;margin-bottom:20px}
+.service h3{font-size:21px;margin-bottom:15px}
+.service p{color:#999;line-height:1.6;min-height:48px}
+.price{font-size:25px;color:#ef4943;margin-top:22px;font-weight:bold}
+.advantages{background:#191a1e}
+.adv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.adv{padding:25px}
+.adv b{display:block;font-size:20px;margin:15px 0}
+.adv p{color:#999;line-height:1.6}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.person{background:#1b1c20;text-align:center;padding-bottom:24px}
+.person img{width:100%;height:250px;object-fit:cover;display:block}
+.person h3{margin:20px 0 8px}
+.person p{color:#aaa;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:230px;object-fit:cover}
+.booking{background:#191a1e}
+.booking-form{max-width:650px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.booking-form input,.booking-form select,.booking-form textarea{
+width:100%;padding:15px;background:#101113;color:white;border:1px solid #444;font-size:15px}
+.booking-form textarea{grid-column:1/-1;min-height:110px;resize:vertical}
+.booking-form button{grid-column:1/-1}
+.note{grid-column:1/-1;color:#999;font-size:13px;line-height:1.5}
+#message{grid-column:1/-1;color:#ef4943;text-align:center;line-height:1.6}
+.contacts{text-align:center;background:#101113}
+.contacts p{color:#aaa;margin:13px}
+footer{padding:28px;text-align:center;color:#777;border-top:1px solid #292a2d}
+@media(max-width:750px){
+ header{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap}
+ nav{padding:12px 0}
+ nav a{margin:0 10px 0 0;font-size:12px}
+ .hero{min-height:500px;padding:55px 7%}
+ section{padding:65px 6%}
+ .services,.adv-grid,.team,.gallery{grid-template-columns:1fr}
+ .person img{height:300px}
+ .booking-form{grid-template-columns:1fr}
+ .booking-form textarea,.booking-form button,.note,#message{grid-column:1}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">TURBO <span>GARAGE</span></div>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#about">О нас</a>
+    <a href="#gallery">Работы</a>
+    <a href="#booking">Заявка</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">АВТОСЕРВИС • КАЧЕСТВО • НАДЁЖНОСТЬ</div>
+    <h1>ТВОЙ АВТОМОБИЛЬ.<br><span>НАША ЗАБОТА.</span></h1>
+    <p>Профессиональное обслуживание автомобилей. Современное оборудование, опытные мастера и внимательное отношение к каждой машине.</p>
+    <a class="btn" href="#booking">ОСТАВИТЬ ЗАЯВКУ</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2 class="section-title">НАШИ <span class="red">УСЛУГИ</span></h2>
+  <p class="section-sub">Комплексное обслуживание твоего автомобиля</p>
+  <div class="services">
+    <div class="service">
+      <div class="symbol">🔧</div>
+      <h3>Диагностика</h3>
+      <p>Проверка основных систем автомобиля и поиск неисправностей.</p>
+      <div class="price">от 1 500 ₽</div>
+    </div>
+    <div class="service">
+      <div class="symbol">🛢️</div>
+      <h3>Замена масла</h3>
+      <p>Замена моторного масла и фильтров с проверкой уровня жидкостей.</p>
+      <div class="price">от 2 000 ₽</div>
+    </div>
+    <div class="service">
+      <div class="symbol">🛞</div>
+      <h3>Шиномонтаж</h3>
+      <p>Снятие, установка, балансировка и проверка колёс.</p>
+      <div class="price">от 2 500 ₽</div>
+    </div>
+    <div class="service">
+      <div class="symbol">⚙️</div>
+      <h3>Ремонт двигателя</h3>
+      <p>Проверка и ремонт двигателя с использованием современного оборудования.</p>
+      <div class="price">от 5 000 ₽</div>
+    </div>
+    <div class="service">
+      <div class="symbol">🛑</div>
+      <h3>Тормозная система</h3>
+      <p>Проверка колодок, дисков и обслуживание тормозной системы.</p>
+      <div class="price">от 2 000 ₽</div>
+    </div>
+    <div class="service">
+      <div class="symbol">🚘</div>
+      <h3>Подвеска</h3>
+      <p>Диагностика ходовой части и устранение посторонних шумов.</p>
+      <div class="price">от 3 000 ₽</div>
+    </div>
+  </div>
+</section>
+
+<section class="advantages" id="about">
+  <h2 class="section-title">ПОЧЕМУ <span class="red">МЫ</span></h2>
+  <p class="section-sub">Сервис, которому доверяют</p>
+  <div class="adv-grid">
+    <div class="adv">
+      <div class="symbol">🏆</div>
+      <b>Опытные мастера</b>
+      <p>Внимательно подходим к каждой задаче и автомобилю.</p>
+    </div>
+    <div class="adv">
+      <div class="symbol">🔍</div>
+      <b>Точная диагностика</b>
+      <p>Используем современное оборудование для проверки авто.</p>
+    </div>
+    <div class="adv">
+      <div class="symbol">⏱️</div>
+      <b>Экономия времени</b>
+      <p>Согласовываем работы и стараемся соблюдать сроки.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <h2 class="section-title">НАШИ <span class="red">СПЕЦИАЛИСТЫ</span></h2>
+  <p class="section-sub">Команда профессионалов</p>
+  <div class="team">
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=80" alt="Автомеханик">
+      <h3>Александр</h3><p>Механик • 10 лет опыта</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Максим — автомеханик">
+      <h3>Максим</h3><p>Диагност • 7 лет опыта</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=700&q=80" alt="Автомастерская">
+      <h3>Дмитрий</h3><p>Автомеханик • 8 лет опыта</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">НАШ <span class="red">АВТОСЕРВИС</span></h2>
+  <p class="section-sub">Работаем с вниманием к деталям</p>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80" alt="Автосервис">
+    <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=700&q=80" alt="Ремонт автомобиля">
+    <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=80" alt="Работа механика">
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <h2 class="section-title">ОСТАВЬ <span class="red">ЗАЯВКУ</span></h2>
+  <p class="section-sub">Расскажи, что случилось с автомобилем</p>
+  <form class="booking-form" id="bookingForm">
+    <input required placeholder="Твоё имя" maxlength="60">
+    <input required type="tel" placeholder="Номер телефона">
+    <input required placeholder="Марка автомобиля">
+    <select required>
+      <option value="">Выбери услугу</option>
+      <option>Диагностика</option>
+      <option>Замена масла</option>
+      <option>Шиномонтаж</option>
+      <option>Ремонт двигателя</option>
+      <option>Тормозная система</option>
+      <option>Подвеска</option>
+      <option>Другое</option>
+    </select>
+    <textarea placeholder="Опиши проблему (необязательно)" maxlength="500"></textarea>
+    <button class="btn" type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+    <p class="note">Демонстрационная форма: заявка пока не отправляется. Для реального сайта подключим телефон, мессенджер или сервер.</p>
+    <p id="message"></p>
+  </form>
+</section>
+
+<section class="contacts">
+  <h2 class="section-title">КОНТАКТЫ <span class="red">И АДРЕС</span></h2>
+  <p>📍 Адрес: ул. Автомобильная, 10</p>
+  <p>📞 Телефон: +7 (900) 000-00-00</p>
+  <p>🕒 Пн–Сб: 09:00–20:00</p>
+</section>
+
+<footer>© 2026 TURBO GARAGE • АВТОСЕРВИС</footer>
+
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('message').textContent =
+    'Демонстрация: форма работает, но заявка не отправлена. Для реального приёма заявок подключим отправку.';
+});
+</script>
+</body>
+</html>
+
