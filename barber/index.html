@@ -1,1 +1,202 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACK BLADE — Барбершоп</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#111;color:#f5f1e9;font-family:Arial,sans-serif}
+header{height:76px;padding:0 8%;display:flex;align-items:center;
+justify-content:space-between;background:#111;position:sticky;top:0;z-index:10;
+border-bottom:1px solid #292929}
+.logo{font-size:23px;font-weight:900;letter-spacing:3px}
+.logo span{color:#c79b52}
+nav a{color:#ddd;text-decoration:none;margin-left:24px;font-size:14px}
+nav a:hover{color:#d5a85e}
+.hero{min-height:570px;display:flex;align-items:center;padding:70px 10%;
+background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.35)),
+url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:620px}
+.eyebrow{color:#d2a35a;letter-spacing:4px;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(45px,7vw,78px);line-height:1.04;margin-bottom:22px}
+h1 span{color:#d2a35a}
+.hero p{color:#ccc;line-height:1.8;max-width:470px;margin-bottom:32px}
+.btn{display:inline-block;background:#c99b52;color:#111;padding:15px 25px;
+text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#e2b96f}
+section{padding:85px 9%}
+.section-title{text-align:center;font-size:36px;margin-bottom:14px}
+.section-sub{text-align:center;color:#999;margin-bottom:48px}
+.gold{color:#d2a35a}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{background:#1b1b1b;padding:30px;border:1px solid #303030}
+.service h3{font-size:21px;margin-bottom:15px}
+.service p{color:#999;line-height:1.6;min-height:48px}
+.price{font-size:25px;color:#d2a35a;margin-top:22px;font-weight:bold}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.person{background:#1b1b1b;text-align:center;padding-bottom:24px}
+.person img{width:100%;height:280px;object-fit:cover;display:block}
+.person h3{margin:20px 0 8px}
+.person p{color:#aaa;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:230px;object-fit:cover}
+.booking{background:#1b1b1b}
+.booking-form{max-width:650px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.booking-form input,.booking-form select{width:100%;padding:15px;background:#111;
+color:white;border:1px solid #444;font-size:15px}
+.booking-form button{grid-column:1/-1}
+.note{grid-column:1/-1;color:#999;font-size:13px;line-height:1.5}
+#message{grid-column:1/-1;color:#d2a35a;text-align:center;line-height:1.6}
+.contacts{text-align:center;background:#111}
+.contacts p{color:#aaa;margin:13px}
+footer{padding:28px;text-align:center;color:#777;border-top:1px solid #292929}
+@media(max-width:750px){
+ header{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap}
+ nav{padding:12px 0}
+ nav a{margin:0 10px 0 0;font-size:12px}
+ .hero{min-height:500px;padding:55px 7%}
+ section{padding:65px 6%}
+ .services,.team,.gallery{grid-template-columns:1fr}
+ .person img{height:330px}
+ .booking-form{grid-template-columns:1fr}
+ .booking-form button,.note,#message{grid-column:1}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BLACK <span>BLADE</span></div>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#team">Мастера</a>
+    <a href="#gallery">Работы</a>
+    <a href="#booking">Запись</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">МУЖСКОЙ СТИЛЬ • ХАРАКТЕР • КАЧЕСТВО</div>
+    <h1>ТВОЙ СТИЛЬ.<br><span>ТВОИ ПРАВИЛА.</span></h1>
+    <p>Место, где создают не просто стрижки, а индивидуальный образ. Профессиональные мастера и внимание к каждой детали.</p>
+    <a class="btn" href="#booking">ЗАПИСАТЬСЯ</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2 class="section-title">НАШИ <span class="gold">УСЛУГИ</span></h2>
+  <p class="section-sub">Качественный уход и безупречный стиль</p>
+  <div class="services">
+    <div class="service">
+      <h3>Мужская стрижка</h3>
+      <p>Подбор формы и стрижка с учётом твоего стиля.</p>
+      <div class="price">1 500 ₽</div>
+    </div>
+    <div class="service">
+      <h3>Оформление бороды</h3>
+      <p>Чёткие контуры и аккуратная форма бороды.</p>
+      <div class="price">900 ₽</div>
+    </div>
+    <div class="service">
+      <h3>Стрижка + борода</h3>
+      <p>Полное обновление образа от наших мастеров.</p>
+      <div class="price">2 100 ₽</div>
+    </div>
+    <div class="service">
+      <h3>Детская стрижка</h3>
+      <p>Аккуратная стрижка и комфортная атмосфера.</p>
+      <div class="price">1 100 ₽</div>
+    </div>
+    <div class="service">
+      <h3>Королевское бритьё</h3>
+      <p>Классическое бритьё с горячим полотенцем.</p>
+      <div class="price">1 200 ₽</div>
+    </div>
+    <div class="service">
+      <h3>Укладка</h3>
+      <p>Финальный штрих для твоего идеального образа.</p>
+      <div class="price">500 ₽</div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <h2 class="section-title">НАШИ <span class="gold">МАСТЕРА</span></h2>
+  <p class="section-sub">Люди, которым можно доверить свой стиль</p>
+  <div class="team">
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80" alt="Мастер барбершопа">
+      <h3>Александр</h3><p>Топ-барбер • 7 лет опыта</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80" alt="Мастер барбершопа">
+      <h3>Максим</h3><p>Барбер • 5 лет опыта</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80" alt="Мастер барбершопа">
+      <h3>Дмитрий</h3><p>Барбер • 4 года опыта</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">НАШИ <span class="gold">РАБОТЫ</span></h2>
+  <p class="section-sub">Стиль начинается с деталей</p>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=700&q=80" alt="Мужская стрижка">
+    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80" alt="Работа барбера">
+    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80" alt="Барбершоп">
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <h2 class="section-title">ЗАПИШИСЬ <span class="gold">К НАМ</span></h2>
+  <p class="section-sub">Оставь заявку, и мы свяжемся с тобой</p>
+  <form class="booking-form" id="bookingForm">
+    <input required placeholder="Твоё имя" maxlength="60">
+    <input required type="tel" placeholder="Номер телефона">
+    <select required>
+      <option value="">Выбери услугу</option>
+      <option>Мужская стрижка</option>
+      <option>Оформление бороды</option>
+      <option>Стрижка + борода</option>
+      <option>Детская стрижка</option>
+      <option>Королевское бритьё</option>
+      <option>Укладка</option>
+    </select>
+    <input required type="date" id="date">
+    <button class="btn" type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+    <p class="note">Это демонстрационная форма. Заявка пока никуда не отправляется. Для реального приёма заявок нужно подключить телефон, мессенджер или сервер.</p>
+    <p id="message"></p>
+  </form>
+</section>
+
+<section class="contacts">
+  <h2 class="section-title">МЫ <span class="gold">ЖДЁМ ТЕБЯ</span></h2>
+  <p>📍 Адрес: ул. Центральная, 15</p>
+  <p>📞 Телефон: +7 (900) 000-00-00</p>
+  <p>🕒 Ежедневно: 10:00–21:00</p>
+</section>
+
+<footer>© 2026 BLACK BLADE • BARBERSHOP</footer>
+
+<script>
+const dateInput = document.getElementById('date');
+const today = new Date();
+const localToday = new Date(today.getTime() - today.getTimezoneOffset()*60000)
+  .toISOString().split('T')[0];
+dateInput.min = localToday;
+
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('message').textContent =
+    'Демонстрация: форма работает, но заявка не отправлена. Для реальной записи подключим приём заявок.';
+});
+</script>
+</body>
+</html>
+
